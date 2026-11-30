@@ -1,0 +1,17 @@
+CalculiX (ccx 2.23) is free software under the GNU General Public License,
+version 2 (LICENSE.txt in this folder). PDT starts it as a separate program.
+
+The program pdt/structural_tool/bin/ccx was built from the files in the folder "source"
+next to this file: the CalculiX 2.23, SPOOLES 2.2 and ARPACK 96 sources (with the ARPACK
+patch) as their authors publish them, two patches of https://github.com/calculix/CalculiX-Windows
+at commit 60c9a10b350ec813f4d493098f47f7a8b96cd276 (ARPACK UTIL/second.f, SPOOLES I2Ohash/src/util.c),
+and the build script build_ccx.sh, which holds every command and compiler flag of the build.
+The build ran in the container image
+quay.io/pypa/manylinux_2_28_x86_64@sha256:9555ba6c479fa69a2aa80ad1dc57154a60d562b19df159361d9379a02beb1e36
+(AlmaLinux 8, GCC 14).
+
+The GCC runtime libraries next to ccx (libgfortran.so.5, libgomp.so.1, libquadmath.so.0)
+are those of AlmaLinux 8 (libgfortran 8.5.0-30.el8_10.alma.1, libquadmath 8.5.0-30.el8_10.alma.1, libgomp 8.5.0-30.el8_10.alma.1).
+libgfortran and libgomp are under the GNU GPL version 3 with the GCC Runtime Library
+Exception 3.1, libquadmath under the GNU LGPL version 2.1: their texts are in the folder
+"runtime". Their source is the AlmaLinux 8 source package gcc-8.5.0-30.el8_10.alma.1.

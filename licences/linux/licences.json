@@ -1,0 +1,3304 @@
+[
+ {
+  "kind": "runtime",
+  "name": "cpython",
+  "version": "3.12.13",
+  "licence": "PSF-2.0; the libraries built into it: bzip2, expat, libedit, libffi, liblzma, libuuid, mpdecimal, ncurses, openssl-3, sqlite, zlib (permissive; their texts in this folder)",
+  "why": "the Python of the app",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE.bzip2.txt",
+   "LICENSE.expat.txt",
+   "LICENSE.libedit.txt",
+   "LICENSE.libffi.txt",
+   "LICENSE.liblzma.txt",
+   "LICENSE.libuuid.txt",
+   "LICENSE.mpdecimal.txt",
+   "LICENSE.ncurses.txt",
+   "LICENSE.openssl-3.txt",
+   "LICENSE.sqlite.txt",
+   "LICENSE.zlib.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "about-time",
+  "version": "4.2.1",
+  "licence": "MIT License; MIT",
+  "why": "required by alive-progress",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "alive-progress",
+  "version": "3.3.0",
+  "licence": "MIT License; MIT",
+  "why": "required by pymoo",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "annotated-doc",
+  "version": "0.0.5",
+  "licence": "MIT",
+  "why": "required by fastapi",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "annotated-types",
+  "version": "0.7.0",
+  "licence": "MIT License",
+  "why": "required by pydantic",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "anyio",
+  "version": "4.15.1",
+  "licence": "MIT",
+  "why": "required by starlette",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "anytree",
+  "version": "2.13.0",
+  "licence": "Apache-2.0",
+  "why": "imported as anytree",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "autograd",
+  "version": "1.8.0",
+  "licence": "MIT License; The MIT License (MIT)",
+  "why": "required by pymoo",
+  "verdict": "ok",
+  "files": [
+   "license.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "backoff",
+  "version": "2.2.1",
+  "licence": "MIT License; MIT",
+  "why": "required by posthog",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "bcrypt",
+  "version": "5.0.0",
+  "licence": "Apache Software License; Apache-2.0",
+  "why": "required by paramiko",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "black",
+  "version": "26.5.1",
+  "licence": "MIT",
+  "why": "imported as black",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "boto3",
+  "version": "1.43.26",
+  "licence": "Apache-2.0",
+  "why": "imported as boto3",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "NOTICE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "botocore",
+  "version": "1.43.36",
+  "licence": "Apache-2.0",
+  "why": "imported as botocore",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "NOTICE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "casadi",
+  "version": "3.7.2",
+  "licence": "GNU Lesser General Public License v3 or later (LGPLv3+)",
+  "why": "imported as casadi",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE_1_0.txt",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.txt"
+  ],
+  "source": [
+   {
+    "file": "casadi-3.7.2.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/92/62/1e98662024915ecb09c6894c26a3f497f4afa66570af3f53db4651fc45f1/casadi-3.7.2.tar.gz",
+    "sha256": "b4d7bd8acdc4180306903ae1c9eddaf41be2a3ae2fa7154c57174ae64acdc60d"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "certifi",
+  "version": "2026.6.17",
+  "licence": "Mozilla Public License 2.0 (MPL 2.0); MPL-2.0",
+  "why": "required by requests",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "MPL-2.0.txt"
+  ],
+  "source": [
+   {
+    "file": "certifi-2026.6.17.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/c9/c7/424b75da314c1045981bd9777432fad05a9e0c69daa4ed7e308bbaffe405/certifi-2026.6.17.tar.gz",
+    "sha256": "024c88eeec92ca068db80f02b8b07c9cef7b9fe261d1d535abfd5abd6f6af432"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "cffi",
+  "version": "2.0.0",
+  "licence": "MIT",
+  "why": "required by cryptography",
+  "verdict": "ok",
+  "files": [
+   "AUTHORS",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "charset-normalizer",
+  "version": "3.4.7",
+  "licence": "MIT",
+  "why": "required by requests",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "click",
+  "version": "8.4.2",
+  "licence": "BSD-3-Clause",
+  "why": "required by black",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "cma",
+  "version": "4.4.4",
+  "licence": "BSD-3-Clause",
+  "why": "required by pymoo",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "contourpy",
+  "version": "1.3.3",
+  "licence": "BSD License; BSD 3-Clause License",
+  "why": "imported as contourpy",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "cryptography",
+  "version": "49.0.0",
+  "licence": "Apache-2.0 OR BSD-3-Clause",
+  "why": "imported as cryptography",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE.APACHE",
+   "LICENSE.BSD"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "cycler",
+  "version": "0.12.1",
+  "licence": "BSD License; Copyright (c) 2015, matplotlib project",
+  "why": "required by matplotlib",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "deprecated",
+  "version": "1.3.1",
+  "licence": "MIT License; MIT",
+  "why": "required by pymoo",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.rst"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "distro",
+  "version": "1.9.0",
+  "licence": "Apache Software License; Apache License, Version 2.0",
+  "why": "required by posthog",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "et-xmlfile",
+  "version": "2.0.0",
+  "licence": "MIT License; MIT",
+  "why": "required by openpyxl",
+  "verdict": "ok",
+  "files": [
+   "AUTHORS.txt",
+   "LICENCE.python",
+   "LICENCE.rst"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "ezdxf",
+  "version": "1.4.3",
+  "licence": "MIT License",
+  "why": "imported as ezdxf",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "fastapi",
+  "version": "0.156.4",
+  "licence": "MIT",
+  "why": "imported as fastapi",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "fonttools",
+  "version": "4.63.0",
+  "licence": "MIT",
+  "why": "required by ezdxf",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE.external"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "google-api-core",
+  "version": "2.31.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "imported as google",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "google-auth",
+  "version": "2.55.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "imported as google",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "google-cloud-core",
+  "version": "2.6.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "imported as google",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "google-cloud-storage",
+  "version": "3.9.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "imported as google",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "google-crc32c",
+  "version": "1.8.0",
+  "licence": "Apache-2.0 (read from dist-info/licenses/LICENSE, the Apache License 2.0 text)",
+  "why": "required by google-resumable-media",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "google-resumable-media",
+  "version": "2.10.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "imported as google",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "googleapis-common-protos",
+  "version": "1.75.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "imported as google",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "graphemeu",
+  "version": "0.7.2",
+  "licence": "Copyright (c) 2017 The Python Packaging Authority (PyPA)",
+  "why": "required by alive-progress",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "greenlet",
+  "version": "3.5.2",
+  "licence": "MIT AND PSF-2.0",
+  "why": "required by sqlalchemy",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE.PSF"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "h11",
+  "version": "0.16.0",
+  "licence": "MIT License; MIT",
+  "why": "required by uvicorn",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "h5py",
+  "version": "3.15.1",
+  "licence": "BSD-3-Clause",
+  "why": "imported as h5py",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "license.txt",
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "idna",
+  "version": "3.18",
+  "licence": "BSD-3-Clause",
+  "why": "required by requests",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "invoke",
+  "version": "3.0.3",
+  "licence": "BSD-2-Clause",
+  "why": "required by paramiko",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "jaraco-classes",
+  "version": "3.4.0",
+  "licence": "MIT License",
+  "why": "required by keyring",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "jaraco-context",
+  "version": "6.1.2",
+  "licence": "MIT",
+  "why": "required by keyring",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "jaraco-functools",
+  "version": "4.6.0",
+  "licence": "MIT",
+  "why": "required by keyring",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "jeepney",
+  "version": "0.9.0",
+  "licence": "MIT",
+  "why": "imported as jeepney",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "jmespath",
+  "version": "1.1.0",
+  "licence": "MIT License; MIT",
+  "why": "required by boto3",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "joblib",
+  "version": "1.5.3",
+  "licence": "BSD-3-Clause",
+  "why": "required by scikit-learn",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "keyring",
+  "version": "25.7.0",
+  "licence": "MIT",
+  "why": "imported as keyring",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "kiwisolver",
+  "version": "1.5.0",
+  "licence": "BSD License; =========================",
+  "why": "required by matplotlib",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "llvmlite",
+  "version": "0.50.0",
+  "licence": "BSD-2-Clause AND Apache-2.0 WITH LLVM-exception",
+  "why": "required by numba",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE.thirdparty"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "matplotlib",
+  "version": "3.10.8",
+  "licence": "Python Software Foundation License; License agreement for matplotlib versions 1.3.0 and later",
+  "why": "imported as matplotlib",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE_DEJAVU",
+   "LICENSE_STIX"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "moocore",
+  "version": "0.3.1",
+  "licence": "LGPL-2.1-or-later",
+  "why": "required by pymoo",
+  "verdict": "ok",
+  "files": [
+   "COPYRIGHTS"
+  ],
+  "source": [
+   {
+    "file": "moocore-0.3.1.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/9c/95/0e36dbb8f44690a3540ca3c8c08f9000799d95a5eeec2a49abc7c76a8a0f/moocore-0.3.1.tar.gz",
+    "sha256": "a8f83cfbc0aa81c1c9dd33e473adbc9b638dc3b1a6943753f8146770bb76bae4"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "more-itertools",
+  "version": "11.2.1",
+  "licence": "MIT",
+  "why": "required by jaraco-classes",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "mpmath",
+  "version": "1.3.0",
+  "licence": "BSD License; BSD",
+  "why": "required by sympy",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "mypy-extensions",
+  "version": "1.1.0",
+  "licence": "MIT",
+  "why": "required by black",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "netgen-mesher",
+  "version": "6.2.2605",
+  "licence": "LGPL-2.1-only",
+  "why": "imported as netgen",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "AUTHORS",
+   "LICENSE"
+  ],
+  "source": [
+   {
+    "file": "netgen-6.2.2605.tar.gz",
+    "url": "https://github.com/NGSolve/netgen/archive/refs/tags/v6.2.2605.tar.gz",
+    "sha256": "0bc324ee330d34a63fb5b46bd8db32c0beae4bc53cfb1ce1d1f993d3d430e062"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "netgen-occt",
+  "version": "7.8.1",
+  "licence": "GNU Lesser General Public License v2 or later (LGPLv2+)",
+  "why": "required by netgen-mesher",
+  "verdict": "ok",
+  "files": [
+   "LICENSE_LGPL_21.txt"
+  ],
+  "source": [
+   {
+    "file": "OCCT-7_8_1.tar.gz",
+    "url": "https://github.com/Open-Cascade-SAS/OCCT/archive/refs/tags/V7_8_1.tar.gz",
+    "sha256": "7321af48c34dc253bf8aae3f0430e8cb10976961d534d8509e72516978aa82f5"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "ngsolve",
+  "version": "6.2.2605",
+  "licence": "LGPL-2.1-only",
+  "why": "imported as ngsolve",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ],
+  "source": [
+   {
+    "file": "ngsolve-6.2.2605.tar.gz",
+    "url": "https://github.com/NGSolve/ngsolve/archive/refs/tags/v6.2.2605.tar.gz",
+    "sha256": "0ff0b30134270faf33a264149297ec1e2dbcc185ee18e8791b922ce42c7a77d6"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "ngsolve-openblas",
+  "version": "0.3.33",
+  "licence": "BSD-3-Clause",
+  "why": "required by ngsolve",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "numba",
+  "version": "0.68.0",
+  "licence": "BSD License; BSD",
+  "why": "imported as numba",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSES.third-party"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "numpy",
+  "version": "2.4.2",
+  "licence": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+  "why": "imported as numpy",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE.txt",
+   "COPYING",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "openpyxl",
+  "version": "3.1.5",
+  "licence": "MIT License; MIT",
+  "why": "imported as openpyxl",
+  "verdict": "ok",
+  "files": [
+   "LICENCE.rst"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "opentelemetry-api",
+  "version": "1.45.1",
+  "licence": "Apache-2.0",
+  "why": "required by fastapi",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "packaging",
+  "version": "26.2",
+  "licence": "Apache-2.0 OR BSD-2-Clause",
+  "why": "required by black",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE.APACHE",
+   "LICENSE.BSD"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pandas",
+  "version": "3.0.1",
+  "licence": "BSD License; BSD 3-Clause License",
+  "why": "imported as pandas",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "paramiko",
+  "version": "5.0.0",
+  "licence": "LGPL-2.1",
+  "why": "imported as paramiko",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ],
+  "source": [
+   {
+    "file": "paramiko-5.0.0.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/62/93/dcc25d52f49022ae6175d15e6bd751f1acc99b98bc61fc55e5155a7be2e7/paramiko-5.0.0.tar.gz",
+    "sha256": "36763b5b95c2a0dcfdf1abc48e48156ee425b21efe2f0e787c2dd5a95c0e5e79"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pathspec",
+  "version": "1.1.1",
+  "licence": "Mozilla Public License 2.0 (MPL 2.0)",
+  "why": "required by black",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ],
+  "source": [
+   {
+    "file": "pathspec-1.1.1.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/5a/82/42f767fc1c1143d6fd36efb827202a2d997a375e160a71eb2888a925aac1/pathspec-1.1.1.tar.gz",
+    "sha256": "17db5ecd524104a120e173814c90367a96a98d07c45b2e10c2f3919fff91bf5a"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pillow",
+  "version": "12.2.0",
+  "licence": "MIT-CMU",
+  "why": "required by matplotlib",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "platformdirs",
+  "version": "4.10.0",
+  "licence": "MIT; MIT License",
+  "why": "imported as platformdirs",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pooch",
+  "version": "1.9.0",
+  "licence": "BSD-3-Clause",
+  "why": "imported as pooch",
+  "verdict": "ok",
+  "files": [
+   "AUTHORS.md",
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "posthog",
+  "version": "7.20.5",
+  "licence": "MIT License; MIT",
+  "why": "imported as posthog",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "proto-plus",
+  "version": "1.28.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "required by google-api-core",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "protobuf",
+  "version": "6.33.6",
+  "licence": "3-Clause BSD License",
+  "why": "imported as google",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "psutil",
+  "version": "7.2.2",
+  "licence": "BSD-3-Clause",
+  "why": "imported as psutil",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "psycopg2-binary",
+  "version": "2.9.11",
+  "licence": "GNU Library or Lesser General Public License (LGPL); LGPL with exceptions",
+  "why": "imported as psycopg2",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ],
+  "source": [
+   {
+    "file": "psycopg2-binary-2.9.11.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/ac/6c/8767aaa597ba424643dc87348c6f1754dd9f48e80fdc1b9f7ca5c3a7c213/psycopg2-binary-2.9.11.tar.gz",
+    "sha256": "b6aed9e096bf63f9e75edf2581aa9a7e7186d97ab5c177aa6c87797cd591236c"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pyarrow",
+  "version": "26.0.0",
+  "licence": "Apache-2.0",
+  "why": "imported as pyarrow",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "NOTICE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pyasn1",
+  "version": "0.6.3",
+  "licence": "BSD-2-Clause",
+  "why": "required by pyasn1-modules",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.rst"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pyasn1-modules",
+  "version": "0.4.2",
+  "licence": "BSD License; BSD",
+  "why": "required by google-auth",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pybammsolvers",
+  "version": "0.6.0",
+  "licence": "BSD-3-Clause (read from dist-info/licenses/LICENSE, the PyBaMM Team)",
+  "why": "imported as pybammsolvers",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pycparser",
+  "version": "3.0",
+  "licence": "BSD-3-Clause",
+  "why": "required by cffi",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pydantic",
+  "version": "2.14.1",
+  "licence": "MIT",
+  "why": "imported as pydantic",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pydantic-core",
+  "version": "2.50.1",
+  "licence": "MIT",
+  "why": "required by pydantic",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pymoo",
+  "version": "0.6.1.6",
+  "licence": "Apache-2.0",
+  "why": "imported as pymoo",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pynacl",
+  "version": "1.6.2",
+  "licence": "Apache Software License; Apache-2.0",
+  "why": "required by paramiko",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE.libsodium.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pyparsing",
+  "version": "3.3.2",
+  "licence": "MIT",
+  "why": "required by ezdxf",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "python-dateutil",
+  "version": "2.9.0.post0",
+  "licence": "BSD License; Apache Software License; Dual License",
+  "why": "required by botocore",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pytokens",
+  "version": "0.4.1",
+  "licence": "MIT License",
+  "why": "required by black",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "pyyaml",
+  "version": "6.0.3",
+  "licence": "MIT License; MIT",
+  "why": "imported as yaml",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "requests",
+  "version": "2.34.2",
+  "licence": "Apache Software License; Apache-2.0",
+  "why": "required by google-api-core",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "NOTICE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "s3transfer",
+  "version": "0.18.0",
+  "licence": "Apache Software License; Apache License 2.0",
+  "why": "required by boto3",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "NOTICE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "scikit-learn",
+  "version": "1.8.0",
+  "licence": "BSD-3-Clause",
+  "why": "imported as sklearn",
+  "verdict": "ok",
+  "files": [
+   "COPYING",
+   "LICENSE",
+   "LICENSE",
+   "COPYRIGHT"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "scipy",
+  "version": "1.17.1",
+  "licence": "BSD License; Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.",
+  "why": "imported as scipy",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE_DOP",
+   "COPYING_QHULL.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "secretstorage",
+  "version": "3.5.0",
+  "licence": "BSD-3-Clause",
+  "why": "required by keyring",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "shapely",
+  "version": "2.1.2",
+  "licence": "BSD License; BSD 3-Clause",
+  "why": "imported as shapely",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE_GEOS"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "six",
+  "version": "1.17.0",
+  "licence": "MIT License; MIT",
+  "why": "required by python-dateutil",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "sqlalchemy",
+  "version": "2.0.48",
+  "licence": "MIT",
+  "why": "imported as sqlalchemy",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "starlette",
+  "version": "1.9.0",
+  "licence": "BSD-3-Clause",
+  "why": "imported as starlette",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "sympy",
+  "version": "1.14.0",
+  "licence": "BSD License; BSD",
+  "why": "imported as sympy",
+  "verdict": "ok",
+  "files": [
+   "AUTHORS",
+   "LICENSE",
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "threadpoolctl",
+  "version": "3.6.0",
+  "licence": "BSD License; BSD-3-Clause",
+  "why": "imported as threadpoolctl",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "tqdm",
+  "version": "4.67.3",
+  "licence": "MPL-2.0 AND MIT",
+  "why": "imported as tqdm",
+  "verdict": "ok",
+  "files": [
+   "LICENCE",
+   "MPL-2.0.txt"
+  ],
+  "source": [
+   {
+    "file": "tqdm-4.67.3.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/09/a9/6ba95a270c6f1fbcd8dac228323f2777d886cb206987444e4bce66338dd4/tqdm-4.67.3.tar.gz",
+    "sha256": "7d825f03f89244ef73f1d4ce193cb1774a8179fd96f31d7e1dcde62092b960bb"
+   }
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "typing-extensions",
+  "version": "4.16.0",
+  "licence": "PSF-2.0",
+  "why": "imported as typing_extensions",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "typing-inspection",
+  "version": "0.4.4",
+  "licence": "MIT",
+  "why": "required by fastapi",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "urllib3",
+  "version": "2.7.0",
+  "licence": "MIT",
+  "why": "required by botocore",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "uvicorn",
+  "version": "0.54.0",
+  "licence": "BSD-3-Clause",
+  "why": "imported as uvicorn",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "websockets",
+  "version": "17.3",
+  "licence": "BSD-3-Clause",
+  "why": "loaded by name: uvicorn picks its WebSocket implementation by name (the event channel)",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "wrapt",
+  "version": "2.2.2",
+  "licence": "BSD-2-Clause",
+  "why": "required by deprecated",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "xarray",
+  "version": "2026.4.0",
+  "licence": "Apache-2.0",
+  "why": "imported as xarray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "scipy-openblas64",
+  "version": "not read (in numpy 2.4.2)",
+  "licence": "BSD-3-Clause (OpenBLAS, LAPACK; texts in numpy's LICENSE.txt)",
+  "why": "inside the wheel numpy: numpy.libs/libscipy_openblas64_-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE.txt",
+   "COPYING",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.md",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libgfortran",
+  "version": "8.3.1-2.1.1.el7",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "why": "inside the wheel numpy: numpy.libs/libgfortran-040039e1-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-libraries-8.3.1-2.1.1.el7.src.rpm",
+    "url": "https://vault.centos.org/7.9.2009/os/Source/SPackages/gcc-libraries-8.3.1-2.1.1.el7.src.rpm",
+    "sha256": "cf2a1d2c2e5a56eb2e495c2638e64769b73db07555e1f7ce34cbd9feff6891f5"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libquadmath",
+  "version": "4.8.5-44.el7",
+  "licence": "LGPL-2.1-or-later",
+  "why": "inside the wheel numpy: numpy.libs/libquadmath-96973f99-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.LIB.libquadmath"
+  ],
+  "source": [
+   {
+    "file": "gcc-4.8.5-44.el7.src.rpm",
+    "url": "https://vault.centos.org/7.9.2009/os/Source/SPackages/gcc-4.8.5-44.el7.src.rpm",
+    "sha256": "642c4085f6af9565e39583e54a9d7a5d9e6b93dd8c8e9474aec8a892d6c7aa36"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "scipy-openblas",
+  "version": "not read (in scipy 1.17.1)",
+  "licence": "BSD-3-Clause (OpenBLAS, LAPACK; texts in scipy's LICENSE.txt)",
+  "why": "inside the wheel scipy: scipy.libs/libscipy_openblas-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE_DOP",
+   "COPYING_QHULL.txt"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libgfortran",
+  "version": "8.3.1-2.1.1.el7",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "why": "inside the wheel scipy: scipy.libs/libgfortran-040039e1-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-libraries-8.3.1-2.1.1.el7.src.rpm",
+    "url": "https://vault.centos.org/7.9.2009/os/Source/SPackages/gcc-libraries-8.3.1-2.1.1.el7.src.rpm",
+    "sha256": "cf2a1d2c2e5a56eb2e495c2638e64769b73db07555e1f7ce34cbd9feff6891f5"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libquadmath",
+  "version": "4.8.5-44.el7",
+  "licence": "LGPL-2.1-or-later",
+  "why": "inside the wheel scipy: scipy.libs/libquadmath-96973f99-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.LIB.libquadmath"
+  ],
+  "source": [
+   {
+    "file": "gcc-4.8.5-44.el7.src.rpm",
+    "url": "https://vault.centos.org/7.9.2009/os/Source/SPackages/gcc-4.8.5-44.el7.src.rpm",
+    "sha256": "642c4085f6af9565e39583e54a9d7a5d9e6b93dd8c8e9474aec8a892d6c7aa36"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libgfortran",
+  "version": "8.5.0-26.el8_10.alma.1",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "why": "inside the wheel scipy: scipy.libs/libgfortran-8f1e9814*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-26.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-26.el8_10.alma.1.src.rpm",
+    "sha256": "0911864c260a75ae030f3144616e7e5e1359e04ce1c9730ab83906486e3bc79f"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libquadmath",
+  "version": "8.5.0-26.el8_10.alma.1",
+  "licence": "LGPL-2.1-or-later",
+  "why": "inside the wheel scipy: scipy.libs/libquadmath-828275a7*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.LIB.libquadmath"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-26.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-26.el8_10.alma.1.src.rpm",
+    "sha256": "0911864c260a75ae030f3144616e7e5e1359e04ce1c9730ab83906486e3bc79f"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libgomp",
+  "version": "8.5.0-28.el8_10.alma.1",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "why": "inside the wheel scikit-learn: scikit_learn.libs/libgomp-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "sha256": "c94dbbd2cd6d5d01a5a6822ea18f8ce34942c25a80e17b4682d547d5e652dbd0"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "suitesparse",
+  "version": "7.8.3",
+  "licence": "LGPL-2.1-or-later (KLU, BTF); BSD-3-Clause (AMD, COLAMD, SuiteSparse_config)",
+  "why": "inside the wheel pybammsolvers: pybammsolvers.libs/libamd-*, pybammsolvers.libs/libbtf-*, pybammsolvers.libs/libcolamd-*, pybammsolvers.libs/libklu-*, pybammsolvers.libs/libsuitesparseconfig-*",
+  "verdict": "ok",
+  "files": [
+   "AMD_Doc_License.txt",
+   "BTF_Doc_License.txt",
+   "COLAMD_Doc_License.txt",
+   "KLU_Doc_License.txt",
+   "LGPL-2.1.txt",
+   "LICENSE.txt"
+  ],
+  "source": [
+   {
+    "file": "SuiteSparse-7.8.3.tar.gz",
+    "url": "https://github.com/DrTimothyAldenDavis/SuiteSparse/archive/refs/tags/v7.8.3.tar.gz",
+    "sha256": "ce39b28d4038a09c14f21e02c664401be73c0cb96a9198418d6a98a7db73a259"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "sundials",
+  "version": "7.3.0",
+  "licence": "BSD-3-Clause",
+  "why": "inside the wheel pybammsolvers: pybammsolvers.libs/libsundials_*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "NOTICE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "openblas",
+  "version": "0.3.15-6.el8",
+  "licence": "BSD-3-Clause",
+  "why": "inside the wheel pybammsolvers: pybammsolvers.libs/libopenblas-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libgfortran",
+  "version": "8.5.0-28.el8_10.alma.1",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "why": "inside the wheel pybammsolvers: pybammsolvers.libs/libgfortran-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "sha256": "c94dbbd2cd6d5d01a5a6822ea18f8ce34942c25a80e17b4682d547d5e652dbd0"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libgomp",
+  "version": "8.5.0-28.el8_10.alma.1",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "why": "inside the wheel pybammsolvers: pybammsolvers.libs/libgomp-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "sha256": "c94dbbd2cd6d5d01a5a6822ea18f8ce34942c25a80e17b4682d547d5e652dbd0"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libquadmath",
+  "version": "8.5.0-28.el8_10.alma.1",
+  "licence": "LGPL-2.1-or-later",
+  "why": "inside the wheel pybammsolvers: pybammsolvers.libs/libquadmath-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING.LIB.libquadmath"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-28.el8_10.alma.1.src.rpm",
+    "sha256": "c94dbbd2cd6d5d01a5a6822ea18f8ce34942c25a80e17b4682d547d5e652dbd0"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "casadi",
+  "version": "3.7.2",
+  "licence": "LGPL-3.0-or-later",
+  "why": "inside the wheel pybammsolvers: pybammsolvers.libs/libcasadi-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ],
+  "source": [
+   {
+    "file": "casadi-3.7.2.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/92/62/1e98662024915ecb09c6894c26a3f497f4afa66570af3f53db4651fc45f1/casadi-3.7.2.tar.gz",
+    "sha256": "b4d7bd8acdc4180306903ae1c9eddaf41be2a3ae2fa7154c57174ae64acdc60d"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "pillow-libraries",
+  "version": "not read (in pillow 12.2.0)",
+  "licence": "libavif BSD-2-Clause, Brotli MIT, FreeType FTL (the FTL of its dual licence), HarfBuzz MIT, libjpeg-turbo IJG and BSD-3-Clause, Little CMS MIT, XZ Utils 0BSD, OpenJPEG BSD-2-Clause, libpng libpng-2.0, libwebp BSD-3-Clause, LibTIFF libtiff, libxcb and libXau MIT, zstd BSD-3-Clause (texts in pillow's LICENSE)",
+  "why": "inside the wheel pillow: pillow.libs/*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "hdf5",
+  "version": "not read (in h5py 3.15.1)",
+  "licence": "BSD-3-Clause (HDF5; text in h5py's licenses/hdf5.txt)",
+  "why": "inside the wheel h5py: h5py.libs/libhdf5-*, h5py.libs/libhdf5_hl-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "license.txt",
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libaec",
+  "version": "1.1.3",
+  "licence": "BSD-2-Clause",
+  "why": "inside the wheel h5py: h5py.libs/libaec-*, h5py.libs/libsz-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "geos",
+  "version": "3.13.1",
+  "licence": "LGPL-2.1-only (text in shapely's LICENSE_GEOS)",
+  "why": "inside the wheel shapely: shapely.libs/libgeos-*, shapely.libs/libgeos_c-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE_GEOS"
+  ],
+  "source": [
+   {
+    "file": "geos-3.13.1.tar.bz2",
+    "url": "https://download.osgeo.org/geos/geos-3.13.1.tar.bz2",
+    "sha256": "df2c50503295f325e7c8d7b783aca8ba4773919cde984193850cf9e361dfd28c"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libpq",
+  "version": "17.6",
+  "licence": "PostgreSQL (BSD-style)",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libpq-*",
+  "verdict": "ok",
+  "files": [
+   "COPYRIGHT"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "openssl",
+  "version": "3.5.4",
+  "licence": "Apache-2.0",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libcrypto-*, psycopg2_binary.libs/libssl-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "openldap",
+  "version": "2.6.9",
+  "licence": "OLDAP-2.8 (BSD-style)",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libldap-*, psycopg2_binary.libs/liblber-*",
+  "verdict": "ok",
+  "files": [
+   "COPYRIGHT",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "cyrus-sasl",
+  "version": "2.1.28",
+  "licence": "BSD-Attribution-HPND-disclaimer (BSD-style, CMU)",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libsasl2-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "krb5",
+  "version": "1.15.1-55.el7_9",
+  "licence": "MIT and the permissive notices of its parts (krb5 LICENSE)",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libkrb5-*, psycopg2_binary.libs/libk5crypto-*, psycopg2_binary.libs/libkrb5support-*, psycopg2_binary.libs/libgssapi_krb5-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "pcre",
+  "version": "8.32-17.el7",
+  "licence": "BSD-3-Clause",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libpcre-*",
+  "verdict": "ok",
+  "files": [
+   "LICENCE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libselinux",
+  "version": "2.5-15.el7",
+  "licence": "Public domain",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libselinux-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "keyutils",
+  "version": "1.5.8-3.el7",
+  "licence": "LGPL-2.1-or-later",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libkeyutils-*",
+  "verdict": "ok",
+  "files": [
+   "LICENCE.LGPL"
+  ],
+  "source": [
+   {
+    "file": "keyutils-1.5.8-3.el7.src.rpm",
+    "url": "https://vault.centos.org/7.9.2009/os/Source/SPackages/keyutils-1.5.8-3.el7.src.rpm",
+    "sha256": "eff16e16f707fd28436afe4cf7b7c2e34b9f827e7f6beacf3c6eecbf74e9f850"
+   }
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libcom_err",
+  "version": "1.42.9-19.el7",
+  "licence": "MIT (e2fsprogs)",
+  "why": "inside the wheel psycopg2-binary: psycopg2_binary.libs/libcom_err-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "mesa-libglu",
+  "version": "9.0.0-15.el8",
+  "licence": "SGI-B-2.0 (MIT-style)",
+  "why": "inside the wheel netgen-mesher: netgen_mesher.libs/libGLU-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libglvnd",
+  "version": "1.3.4-2.el8",
+  "licence": "MIT-style (libglvnd; based in part on the work of the Khronos Group)",
+  "why": "inside the wheel netgen-mesher: netgen_mesher.libs/libGLX-*, netgen_mesher.libs/libGLdispatch-*, netgen_mesher.libs/libOpenGL-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libxmu",
+  "version": "1.1.3-1.el8",
+  "licence": "MIT",
+  "why": "inside the wheel netgen-mesher: netgen_mesher.libs/libXmu-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libxt",
+  "version": "1.1.5-12.el8",
+  "licence": "MIT",
+  "why": "inside the wheel netgen-mesher: netgen_mesher.libs/libXt-*",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "togl",
+  "version": "2.1 (netgen's ng/Togl2.1)",
+  "licence": "BSD-style (Togl)",
+  "why": "inside the wheel netgen-mesher: netgen_mesher.libs/libtogl.a",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "crc32c",
+  "version": "not read (in google-crc32c 1.8.0)",
+  "licence": "BSD-3-Clause",
+  "why": "inside the wheel google-crc32c: google_crc32c.libs/libcrc32c-*",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "bundled",
+  "name": "libgfortran",
+  "version": "15.2.0",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1",
+  "why": "inside the wheel ngsolve-openblas: ngsolve_openblas/libgfortran.so.5.0.0",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-15.2.0.tar.xz",
+    "url": "https://ftp.gnu.org/gnu/gcc/gcc-15.2.0/gcc-15.2.0.tar.xz",
+    "sha256": "438fd996826b0c82485a29da03a72d71d6e3541a83ec702df4271f6fe025d24e"
+   }
+  ]
+ },
+ {
+  "kind": "vendored",
+  "name": "pybamm",
+  "version": "24.0.0+vendored",
+  "licence": "BSD-3-Clause",
+  "why": "the battery cell model (battery_stage/src/pybamm)",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "program",
+  "name": "calculix",
+  "version": "2.23",
+  "licence": "GPL-2.0-only; a separate program, its source in calculix/source",
+  "why": "the structural solver (built from the sources of calculix/CalculiX-Windows at 60c9a10b350e, release/linux/build_ccx.sh)",
+  "verdict": "ok",
+  "files": [],
+  "source": "calculix/source"
+ },
+ {
+  "kind": "program",
+  "name": "libgfortran",
+  "version": "8.5.0-30.el8_10.alma.1",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1; loaded by ccx only, a separate replaceable file; texts in calculix/runtime",
+  "why": "the Fortran runtime of ccx",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "sha256": "8b476b1cbfd2acb8096c39baa49f336065bbef0a4f2dbb7e5b0390705ac52f51"
+   }
+  ]
+ },
+ {
+  "kind": "program",
+  "name": "libgomp",
+  "version": "8.5.0-30.el8_10.alma.1",
+  "licence": "GPL-3.0-or-later WITH GCC-exception-3.1; loaded by ccx only, a separate replaceable file; texts in calculix/runtime",
+  "why": "the OpenMP runtime of ccx",
+  "verdict": "ok",
+  "files": [
+   "COPYING.RUNTIME",
+   "COPYING3"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "sha256": "8b476b1cbfd2acb8096c39baa49f336065bbef0a4f2dbb7e5b0390705ac52f51"
+   }
+  ]
+ },
+ {
+  "kind": "program",
+  "name": "libquadmath",
+  "version": "8.5.0-30.el8_10.alma.1",
+  "licence": "LGPL-2.1-or-later; loaded by ccx only (through libgfortran), a separate replaceable file; text in calculix/runtime",
+  "why": "the quad-precision maths of the Fortran runtime",
+  "verdict": "ok",
+  "files": [
+   "COPYING.LIB.libquadmath"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "sha256": "8b476b1cbfd2acb8096c39baa49f336065bbef0a4f2dbb7e5b0390705ac52f51"
+   }
+  ]
+ },
+ {
+  "kind": "library",
+  "name": "libquadmath",
+  "version": "8.5.0-30.el8_10.alma.1",
+  "licence": "LGPL-2.1-or-later; a separate replaceable file",
+  "why": "needed by the libgfortran of ngsolve-openblas (site-packages/ngsolve_openblas)",
+  "verdict": "ok",
+  "files": [
+   "COPYING.LIB.libquadmath",
+   "COPYING.LIB.libquadmath"
+  ],
+  "source": [
+   {
+    "file": "gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "url": "https://vault.almalinux.org/8.10/BaseOS/Source/Packages/gcc-8.5.0-30.el8_10.alma.1.src.rpm",
+    "sha256": "8b476b1cbfd2acb8096c39baa49f336065bbef0a4f2dbb7e5b0390705ac52f51"
+   }
+  ]
+ },
+ {
+  "kind": "program",
+  "name": "postgresql",
+  "version": "18.3",
+  "licence": "PostgreSQL License; a separate program, its licence in postgresql",
+  "why": "the database server PDT installs and runs on this PC (release/linux/build_postgres.sh)",
+  "verdict": "ok",
+  "files": []
+ },
+ {
+  "kind": "npm",
+  "name": "@babel/runtime",
+  "version": "7.29.10",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@babel/runtime",
+  "version": "8.0.7",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@base-ui/react",
+  "version": "1.9.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@base-ui/utils",
+  "version": "0.5.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@flekschas/utils",
+  "version": "0.33.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@floating-ui/core",
+  "version": "1.8.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@floating-ui/dom",
+  "version": "1.8.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@floating-ui/react-dom",
+  "version": "2.1.9",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@floating-ui/utils",
+  "version": "0.2.12",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/primitive",
+  "version": "1.2.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-compose-refs",
+  "version": "1.1.5",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-context",
+  "version": "1.3.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-dialog",
+  "version": "1.3.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-dismissable-layer",
+  "version": "1.2.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-focus-guards",
+  "version": "1.2.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-focus-scope",
+  "version": "1.3.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-id",
+  "version": "1.1.4",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-portal",
+  "version": "1.2.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-presence",
+  "version": "1.1.11",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-primitive",
+  "version": "2.2.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-slot",
+  "version": "1.5.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-use-callback-ref",
+  "version": "1.1.5",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-use-controllable-state",
+  "version": "1.3.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-use-effect-event",
+  "version": "0.0.5",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@radix-ui/react-use-layout-effect",
+  "version": "1.1.4",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/query-core",
+  "version": "5.104.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/react-query",
+  "version": "5.104.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/react-store",
+  "version": "0.11.2",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/react-table",
+  "version": "9.3.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/react-virtual",
+  "version": "3.14.21",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/store",
+  "version": "0.11.2",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/table-core",
+  "version": "9.3.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tanstack/virtual-core",
+  "version": "3.19.6",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@types/dom-mediacapture-transform",
+  "version": "0.1.12",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@types/dom-webcodecs",
+  "version": "0.1.13",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@types/node",
+  "version": "25.9.9",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@types/pako",
+  "version": "2.0.4",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@types/raf",
+  "version": "3.4.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@types/trusted-types",
+  "version": "2.0.7",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "aria-hidden",
+  "version": "1.2.6",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "base64-arraybuffer",
+  "version": "1.0.2",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "camera-2d-simple",
+  "version": "3.0.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "canvg",
+  "version": "3.0.11",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "clsx",
+  "version": "2.1.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "license"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "cmdk",
+  "version": "1.1.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "cn",
+  "version": "0.5.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "core-js",
+  "version": "3.51.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "css-line-break",
+  "version": "2.1.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "cssesc",
+  "version": "3.0.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE-MIT.txt"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "detect-node-es",
+  "version": "1.1.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "dom-2d-camera",
+  "version": "2.2.6",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "fast-png",
+  "version": "6.4.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "fflate",
+  "version": "0.8.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "font-family-papandreou",
+  "version": "0.2.0-patch2",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "get-nonce",
+  "version": "1.0.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "gifenc",
+  "version": "1.0.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "gl-matrix",
+  "version": "3.4.4",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "html2canvas",
+  "version": "1.4.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "iobuffer",
+  "version": "5.4.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "json-with-bigint",
+  "version": "3.5.12",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "jspdf",
+  "version": "4.2.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "performance-now",
+  "version": "2.1.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "license.txt"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "pub-sub-es",
+  "version": "3.0.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "raf",
+  "version": "3.4.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "react",
+  "version": "19.3.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "react-dom",
+  "version": "19.3.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "react-remove-scroll",
+  "version": "2.7.2",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "react-remove-scroll-bar",
+  "version": "2.3.8",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "react-resizable-panels",
+  "version": "4.14.6",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "react-style-singleton",
+  "version": "2.2.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "regenerator-runtime",
+  "version": "0.13.11",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "regl",
+  "version": "2.1.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "regl-line",
+  "version": "1.1.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "regl-scatterplot",
+  "version": "1.16.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "reselect",
+  "version": "5.3.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "rgbcolor",
+  "version": "1.0.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "scheduler",
+  "version": "0.28.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "sonner",
+  "version": "2.0.8",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "specificity",
+  "version": "0.4.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "stackblur-canvas",
+  "version": "2.7.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE-MIT.txt"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "svg-pathdata",
+  "version": "6.0.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "svg2pdf.js",
+  "version": "2.8.1",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "svgpath",
+  "version": "2.6.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "text-segmentation",
+  "version": "1.0.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "undici-types",
+  "version": "7.24.6",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "use-callback-ref",
+  "version": "1.3.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "use-sidecar",
+  "version": "1.1.3",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "use-sync-external-store",
+  "version": "1.7.0",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "utrie",
+  "version": "1.0.2",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "zustand",
+  "version": "5.0.15",
+  "licence": "MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@fontsource-variable/ibm-plex-sans",
+  "version": "5.3.0",
+  "licence": "OFL-1.1",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@fontsource-variable/jetbrains-mono",
+  "version": "5.3.0",
+  "licence": "OFL-1.1",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "@tauri-apps/api",
+  "version": "2.12.4",
+  "licence": "Apache-2.0 OR MIT",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE-APACHE-2.0",
+   "LICENSE-MIT",
+   "LICENSE.spdx"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "apache-arrow",
+  "version": "21.2.0",
+  "licence": "Apache-2.0",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "NOTICE.txt"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "class-variance-authority",
+  "version": "0.7.1",
+  "licence": "Apache-2.0",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "echarts",
+  "version": "6.1.0",
+  "licence": "Apache-2.0",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "NOTICE",
+   "licenses"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "flatbuffers",
+  "version": "25.9.23",
+  "licence": "Apache-2.0",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-array",
+  "version": "3.2.4",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-color",
+  "version": "3.1.0",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-contour",
+  "version": "4.0.2",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-format",
+  "version": "3.1.2",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-interpolate",
+  "version": "3.0.1",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-scale",
+  "version": "4.0.2",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-time",
+  "version": "3.1.0",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "d3-time-format",
+  "version": "4.1.0",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "earcut",
+  "version": "3.2.4",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "internmap",
+  "version": "2.0.3",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "kdbush",
+  "version": "4.1.0",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "lucide-react",
+  "version": "1.59.0",
+  "licence": "ISC",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "dompurify",
+  "version": "3.4.17",
+  "licence": "Apache-2.0 (PDT takes this one of the licences it offers)",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "LICENSE-MPL"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "mediabunny",
+  "version": "1.62.0",
+  "licence": "MPL-2.0",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ],
+  "source": [
+   {
+    "file": "mediabunny-1.62.0.tgz",
+    "url": "https://registry.npmjs.org/mediabunny/-/mediabunny-1.62.0.tgz",
+    "sha256": "943c852c707e4bce6afe73d5dec43da894eb964dbf3713460c630368f7393d16"
+   }
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "pako",
+  "version": "2.2.0",
+  "licence": "(MIT AND Zlib)",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "tslib",
+  "version": "2.3.0",
+  "licence": "0BSD",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "CopyrightNotice.txt",
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "tslib",
+  "version": "2.8.1",
+  "licence": "0BSD",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "CopyrightNotice.txt",
+   "LICENSE.txt"
+  ]
+ },
+ {
+  "kind": "npm",
+  "name": "zrender",
+  "version": "6.1.0",
+  "licence": "BSD-3-Clause",
+  "why": "in the UI bundle",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ }
+]

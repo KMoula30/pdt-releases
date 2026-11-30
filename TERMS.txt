@@ -1,0 +1,35 @@
+PDT terms of use
+
+PDT, the Powertrain Design Toolkit, is owned by Konstantinos Moulakis, CEO of MagMotor
+Engineering L.P. ("the owner"). Copyright (c) 2026 the owner. All rights are reserved,
+except the rights these terms and the third-party licences give.
+
+1. Use. You may install and use PDT for evaluation and for the internal work of your
+   organisation.
+
+2. No passing on. You may not give, sell, rent, lend or publish PDT, or a copy of it, to
+   anyone outside your organisation without the owner's written permission.
+
+3. No warranty. PDT is given "as is", without a warranty of any kind, express or implied,
+   including fitness for a particular purpose and the correctness of its results. Check
+   each result before you rely on it.
+
+4. No liability. As far as the law allows, the owner is not liable for any damage or loss
+   that comes from the use of PDT or of its results.
+
+5. Third-party software. PDT contains third-party software. Each part keeps its own
+   licence; the list and the licence texts are in the licences folder (NOTICES.txt).
+   Nothing in these terms limits the rights those licences give you. In particular, you
+   may replace the libraries under the GNU LGPL with versions you changed or built
+   yourself, you may change and debug them for your own use, and you may get their source
+   code as NOTICES.txt explains.
+
+6. Ownership. These terms give you no ownership of PDT. The owner keeps all rights in
+   PDT's own code.
+
+7. Microsoft runtime files. The Windows version of PDT contains files of the Microsoft
+   Visual C++ runtime (msvcp140*.dll, vcomp140*.dll, vcruntime140*.dll), which Microsoft
+   lets PDT distribute under its Visual Studio licence terms. You may use them only as
+   part of PDT. You may not change them, distribute them apart from PDT, remove or change
+   their copyright, trademark or patent notices, or distribute them to run on a platform
+   other than Windows.

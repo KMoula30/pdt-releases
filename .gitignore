@@ -1,0 +1,10 @@
+# The release files are attached to the GitHub releases, never committed.
+*.tar
+*.tar.gz
+*.gpg
+*.pkg.tar.zst
+*.db
+*.files
+*.sha256
+SHA256SUMS
+*.exe

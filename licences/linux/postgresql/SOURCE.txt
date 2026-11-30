@@ -1,0 +1,7 @@
+PostgreSQL 18.3 is under the PostgreSQL License (COPYRIGHT in this folder).
+PDT installs it on the user's PC and runs it as a separate program.
+
+The programs in pdt/postgresql were built from the source archive
+https://ftp.postgresql.org/pub/source/v18.3/postgresql-18.3.tar.bz2
+(sha256 d95663fbbf3a80f81a9d98d895266bdcb74ba274bcc04ef6d76630a72dee016f) by the build script build_postgres.sh of PDT, in the container image
+pdt-box-postgres:9555ba6c479f-2.6.1 with flex-2.6.1-9.el8.x86_64 added.

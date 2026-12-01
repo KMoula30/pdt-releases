@@ -9,7 +9,7 @@ The first release of PDT as an installed program, for Windows 10 and 11 and for 
 - **Design Selection**: compare, filter and rank the designs of a stage.
 - **Optimization**: define a study, run it on this PC, watch it, and use its designs.
 - **Windows:** the installer `PDT_2.0.0_x64-setup.exe`. It installs for your user account without admin rights and without a question, also silently (`/S`). The program files are encrypted: PDT asks for the password at its first start, in a window with a "Show password" box. On the first start PDT can install PostgreSQL as a Windows service.
-- **Arch Linux:** the package `pdt-2.0.0-1-x86_64.pkg.tar.zst`, also in the pacman repository of this project (see the README). The program files are encrypted: PDT asks for the password at its first start. PDT runs in your browser and can set up its own PostgreSQL server.
+- **Arch Linux:** the package `pdt-2.0.0-2-x86_64.pkg.tar.zst`, also in the pacman repository of this project (see the README). The program files are encrypted: PDT asks for the password at its first start, in a window with an eye button that shows what you type. Package release 2.0.0-2 (2026-12-01) also makes the structural check of rotors with magnets seated in pockets much faster. PDT runs in your browser and can set up its own PostgreSQL server.
 - **The third-party sources:** `pdt-2.0.0-linux-x86_64-third-party-sources.tar` and `pdt-2.0.0-windows-x64-third-party-sources.tar`, the source code that the licences of the third-party parts ask for. Not encrypted.
 
 ## Known limits

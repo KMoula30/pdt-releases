@@ -30,13 +30,13 @@ Server = https://github.com/KMoula30/pdt-releases/releases/download/arch
 **Install without the repository.** Download the package and install the file. Updates then do not come by themselves.
 
 ```
-curl -fLO https://github.com/KMoula30/pdt-releases/releases/download/v2.0.0/pdt-2.0.0-1-x86_64.pkg.tar.zst
-sudo pacman -U ./pdt-2.0.0-1-x86_64.pkg.tar.zst
+curl -fLO https://github.com/KMoula30/pdt-releases/releases/download/v2.0.0/pdt-2.0.0-2-x86_64.pkg.tar.zst
+sudo pacman -U ./pdt-2.0.0-2-x86_64.pkg.tar.zst
 ```
 
 If pacman asks which package gives `org.freedesktop.secrets`, choose `gnome-keyring` (on KDE Plasma: `kwallet`).
 
-**Start.** Choose "PDT" in the application menu, or run `pdt` in a terminal. The first start asks for the password and installs the program in your home folder (`~/.local/share/pdt`, about 1.9 GB). This takes about a minute. Then your default browser opens PDT. PDT stops by itself 10 minutes after you close its last browser tab, unless a job runs. File, Quit PDT stops it at once.
+**Start.** Choose "PDT" in the application menu, or run `pdt` in a terminal. The first start asks for the password (click the eye button beside the field to see what you type) and installs the program in your home folder (`~/.local/share/pdt`, about 1.9 GB). This takes about a minute. Then your default browser opens PDT. PDT stops by itself 10 minutes after you close its last browser tab, unless a job runs. File, Quit PDT stops it at once.
 
 **Update.** `sudo pacman -Syu`. The next start of PDT asks for the password once and updates the program in your home folder. Your data in `~/.pdt` stays.
 

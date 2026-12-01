@@ -44,7 +44,27 @@ If pacman asks which package gives `org.freedesktop.secrets`, choose `gnome-keyr
 
 **Your desktop.** PDT keeps passwords in your desktop's keyring and opens files with your desktop's file dialogs. The package installs both services. On Hyprland, make sure the keyring starts with your session (`gnome-keyring-daemon`).
 
-## Windows, Ubuntu and Fedora
+## Windows 10 and 11
+
+**Download** `PDT_2.0.0_x64-setup.exe` and `SHA256SUMS` from the release [v2.0.0](https://github.com/KMoula30/pdt-releases/releases/tag/v2.0.0).
+
+**Install.** Double-click the file. The installer is not signed yet, so Windows SmartScreen shows "Windows protected your PC". Click **More info**, then **Run anyway**. The installer asks for no password and needs no admin rights. It installs PDT for your user account in `%LOCALAPPDATA%\Programs\PDT` and adds "PDT" to the Start menu.
+
+To install without any window, for example from a script:
+
+```
+PDT_2.0.0_x64-setup.exe /S
+```
+
+**Start.** Choose "PDT" in the Start menu. The first start asks for the password in a small window. Tick "Show password" to see what you type. PDT then unpacks the program next to the installed files (about 1.3 GB). This takes a minute or two. The first start of the program can take a few more minutes while the virus scanner checks the new files. Then the PDT window opens.
+
+**Update.** Download and run the installer of the new version. It installs over the old one. The next start of PDT asks for the password once and replaces the program. Your settings and results in `%LOCALAPPDATA%\PDT` stay.
+
+**Remove.** Settings, Apps, Installed apps, PDT, Uninstall. This removes the program and its unpacked copy. Your settings, results and logs stay in `%LOCALAPPDATA%\PDT`. To delete them too, delete that folder.
+
+**What PDT needs.** Windows 10 (version 22H2) or Windows 11, 64-bit. The .NET Framework 4.8 and the Microsoft Edge WebView2 Runtime are part of these systems. If WebView2 is missing, the installer adds it.
+
+## Ubuntu and Fedora
 
 Coming in the next releases.
 
@@ -52,20 +72,22 @@ Coming in the next releases.
 
 PDT keeps the metrics of every result in a PostgreSQL database. On the first start you choose one of two ways:
 
-- **Install PostgreSQL on this PC.** PDT sets up its own server. It runs only while PDT runs and accepts connections from this PC only.
+- **Install PostgreSQL on this PC.** On Linux, PDT sets up its own server. It runs only while PDT runs and accepts connections from this PC only. On Windows, PDT downloads the PostgreSQL installer (about 370 MB) and installs PostgreSQL as a Windows service. Windows asks for admin rights once.
 - **Connect to a server**, for example a PostgreSQL server of your team.
 
 To change this later, use App Settings, Databases. PDT keeps the database password in your keyring, never in a file.
 
 ## When a start fails
 
-A start from the menu that fails shows a notification that names a log file. Send that file and:
+**Windows.** A start that fails shows a message. Send that message and the newest files in `%LOCALAPPDATA%\PDT\logs` (in PDT: Help, Open the log folder).
+
+**Linux.** A start from the menu that fails shows a notification that names a log file. Send that file and:
 
 - the output of `pdt` started in a terminal;
 - the newest files in `~/.pdt/logs`;
 - the output of `cat /etc/os-release; echo $XDG_CURRENT_DESKTOP`.
 
-Do not send `~/.pdt/pdt_config.yaml` without looking at it first: it names your servers. It holds no passwords.
+Do not send `~/.pdt/pdt_config.yaml` (Windows: `%LOCALAPPDATA%\PDT\pdt_config.yaml`) without looking at it first: it names your servers. It holds no passwords.
 
 ## Check a file
 
@@ -77,11 +99,20 @@ sha256sum -c --ignore-missing SHA256SUMS
 
 Each file you downloaded must show `OK`.
 
+On Windows, in PowerShell, in the download folder:
+
+```
+(Get-FileHash .\PDT_2.0.0_x64-setup.exe).Hash.ToLower()
+Select-String PDT_2.0.0_x64-setup.exe .\SHA256SUMS
+```
+
+The two lines must show the same checksum.
+
 ## Third-party software
 
-PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt), with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt`.
+PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt) for Linux and [licences/windows/NOTICES.txt](licences/windows/NOTICES.txt) for Windows, with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt` (Linux) and `%LOCALAPPDATA%\Programs\PDT\licences` (Windows).
 
-Some of these licences (the GNU LGPL and GPL, the MPL) ask that their source code is given with the program. That source code, exactly as its authors publish it, is the file `pdt-<version>-linux-x86_64-third-party-sources.tar` of each release. Its `SOURCES.txt` lists each archive with its address and checksum. These files are not encrypted.
+Some of these licences (the GNU LGPL and GPL, the MPL) ask that their source code is given with the program. That source code, exactly as its authors publish it, is the file `pdt-<version>-linux-x86_64-third-party-sources.tar` (Linux) and `pdt-<version>-windows-x64-third-party-sources.tar` (Windows) of each release. Its `SOURCES.txt` lists each archive with its address and checksum. These files are not encrypted.
 
 You may replace any third-party library with a version you changed or built yourself that keeps the same interface, and you may change and debug it for your own use.
 

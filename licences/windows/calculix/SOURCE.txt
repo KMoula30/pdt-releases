@@ -1,0 +1,19 @@
+CalculiX (ccx 2.23) is free software under the GNU General Public License,
+version 2 (LICENSE.txt in this folder). PDT starts it as a separate program.
+
+The program in pdt/structural_tool/bin is the Windows build of
+https://github.com/calculix/CalculiX-Windows at commit 60c9a10b350ec813f4d493098f47f7a8b96cd276
+(releases/CalculiX-2.23.0-win-x64.zip). Its complete corresponding source is in the folder
+"source" next to this file: the build scripts and documents of that repository, the
+CalculiX 2.23, ARPACK, SPOOLES and pthreads-w32 sources the build compiles, and its patches,
+all from the same commit. The MinGW runtime libraries next to ccx.exe come with that build
+(GCC 4.8.2 (MinGW-W64 x86_64-posix-seh)): libgfortran, libgomp and libgcc_s are under the GNU GPL version 3 with
+the GCC Runtime Library Exception 3.1, libquadmath under the GNU LGPL version 2.1, and
+libwinpthread under the MIT licence; their texts are in the folder "runtime", the MinGW note
+in source/src/doc/LICENSE_MINGW.txt. pthreadGC2.dll is pthreads-w32 2.9.1 (GNU LGPL version
+2.1); its source is source/src/downloads/pthreads-w32-2-9-1-release.zip. The GCC source is in
+the third-party sources file of the release.
+
+Five files of the upstream repository carry a header line that names General Electric
+(src/build.sh, src/clean.sh, src/release.sh, src/doc/README.txt,
+src/doc/BuildInstructions.txt). They are shipped unchanged, as the repository publishes them.

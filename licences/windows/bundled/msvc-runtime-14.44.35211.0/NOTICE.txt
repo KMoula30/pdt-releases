@@ -1,0 +1,15 @@
+Microsoft Visual C++ runtime files
+
+(c) Microsoft Corporation. All rights reserved.
+
+The files msvcp140*.dll, msvcp140_atomic_wait*.dll and vcomp140*.dll that the Windows
+wheels of PDT's third-party packages carry (the msvc-runtime entries of licences.json) are
+files of the Microsoft Visual C++ runtime. They are Microsoft's Distributable Code: the
+Microsoft Software License Terms of Visual Studio let a program distribute the files of
+VC\redist unmodified with the program. Microsoft lists these files at
+
+    https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution
+    https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution
+
+("Visual C++ Runtime Files"). PDT ships them as the wheels carry them. Their use is
+subject to point 7 of TERMS.txt.

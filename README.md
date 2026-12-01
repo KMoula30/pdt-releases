@@ -97,9 +97,38 @@ sudo apt update
 
 **Remove.** `sudo apt remove pdt` removes the system files. Then each user removes the copy in the home folder with `~/.local/bin/pdt-uninstall`. Your data stays in `~/.pdt` (results, settings, the local database). To delete it too: `rm -rf ~/.pdt`.
 
-## Fedora
+## Fedora 44 and 45
 
-Coming in a next release.
+**Install.** Install the package file from its address. dnf downloads it and installs what PDT needs with it. Updates then do not come by themselves.
+
+```
+sudo dnf install https://github.com/KMoula30/pdt-releases/releases/download/v2.0.0/pdt-2.0.0-1.x86_64.rpm
+```
+
+**Install with automatic updates.** Add the PDT package repository once, then install:
+
+```
+curl -fsSL https://raw.githubusercontent.com/KMoula30/pdt-releases/main/fedora/setup.sh | sudo sh
+sudo dnf install pdt
+```
+
+The setup script writes the file `/etc/yum.repos.d/pdt.repo`. You can also write it by hand:
+
+```
+printf '%s\n' '[pdt]' 'name=PDT' \
+    'baseurl=https://raw.githubusercontent.com/KMoula30/pdt-releases/main/fedora' \
+    'enabled=1' 'gpgcheck=0' 'repo_gpgcheck=0' 'skip_if_unavailable=1' | sudo tee /etc/yum.repos.d/pdt.repo
+```
+
+`gpgcheck=0` lets dnf accept the unsigned packages of this repository only. dnf still checks each package against the checksum in the package list of the repository. On each install and update dnf shows `Warning: skipped OpenPGP checks for 1 package from repository: pdt` (for the file address: `from repository: @commandline`). This is expected while the packages are not signed. `skip_if_unavailable=1` lets the updates of the other repositories run when GitHub cannot be reached. To remove the repository: `sudo rm /etc/yum.repos.d/pdt.repo`.
+
+The Fedora Atomic desktops (Silverblue, Kinoite and the like) are not supported: they do not install packages with dnf.
+
+**Start.** Choose "PDT" in the application menu, or run `pdt` in a terminal. The first start asks for the password (click the eye button to see what you type) and installs the program in your home folder (`~/.local/share/pdt`, about 1.9 GB). This takes about a minute. Then your default browser opens PDT. PDT stops by itself 10 minutes after you close its last browser tab, unless a job runs. File, Quit PDT stops it at once.
+
+**Update.** With the repository: `sudo dnf upgrade --refresh`. Without it: install the newer file as above. The next start of PDT asks for the password once and updates the program in your home folder. Your data in `~/.pdt` stays.
+
+**Remove.** `sudo dnf remove pdt` removes the system files. Then each user removes the copy in the home folder with `~/.local/bin/pdt-uninstall`. Your data stays in `~/.pdt` (results, settings, the local database). To delete it too: `rm -rf ~/.pdt`.
 
 ## The database
 
@@ -143,7 +172,7 @@ The two lines must show the same checksum.
 
 ## Third-party software
 
-PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt) for Linux and [licences/windows/NOTICES.txt](licences/windows/NOTICES.txt) for Windows, with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt` (Arch), `/usr/share/doc/pdt` (Ubuntu) and `%LOCALAPPDATA%\Programs\PDT\licences` (Windows).
+PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt) for Linux and [licences/windows/NOTICES.txt](licences/windows/NOTICES.txt) for Windows, with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt` (Arch, Fedora), `/usr/share/doc/pdt` (Ubuntu) and `%LOCALAPPDATA%\Programs\PDT\licences` (Windows).
 
 Some of these licences (the GNU LGPL and GPL, the MPL) ask that their source code is given with the program. That source code, exactly as its authors publish it, is the file `pdt-<version>-linux-x86_64-third-party-sources.tar` (Linux) and `pdt-<version>-windows-x64-third-party-sources.tar` (Windows) of each release. Its `SOURCES.txt` lists each archive with its address and checksum. These files are not encrypted.
 

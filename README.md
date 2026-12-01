@@ -64,9 +64,42 @@ PDT_2.0.0_x64-setup.exe /S
 
 **What PDT needs.** Windows 10 (version 22H2) or Windows 11, 64-bit. The .NET Framework 4.8 and the Microsoft Edge WebView2 Runtime are part of these systems. If WebView2 is missing, the installer adds it.
 
-## Ubuntu and Fedora
+## Ubuntu 22.04, 24.04 and 26.04
 
-Coming in the next releases.
+**Install.** Download the package and install the file. apt installs what PDT needs with it. Updates then do not come by themselves.
+
+```
+curl -fLO https://github.com/KMoula30/pdt-releases/releases/download/v2.0.0/pdt_2.0.0-1_amd64.deb
+sudo apt install ./pdt_2.0.0-1_amd64.deb
+```
+
+**Install with automatic updates.** Add the PDT package repository once, then install:
+
+```
+curl -fsSL https://raw.githubusercontent.com/KMoula30/pdt-releases/main/ubuntu/setup.sh | sudo sh
+sudo apt install pdt
+```
+
+If the system has no `curl`, install it first: `sudo apt install curl`.
+
+The setup script writes one line to `/etc/apt/sources.list.d/pdt.list`. You can also add it by hand:
+
+```
+echo 'deb [trusted=yes] https://github.com/KMoula30/pdt-releases/releases/download/apt ./' | sudo tee /etc/apt/sources.list.d/pdt.list
+sudo apt update
+```
+
+`[trusted=yes]` lets apt accept the unsigned packages of this repository only. To remove the repository: `sudo rm /etc/apt/sources.list.d/pdt.list`, then `sudo apt update`.
+
+**Start.** Choose "PDT" in the application menu, or run `pdt` in a terminal. The first start asks for the password (click the eye button to see what you type; on Ubuntu 22.04 tick "Show passphrase") and installs the program in your home folder (`~/.local/share/pdt`, about 1.9 GB). This takes about a minute. Then your default browser opens PDT. PDT stops by itself 10 minutes after you close its last browser tab, unless a job runs. File, Quit PDT stops it at once.
+
+**Update.** With the repository: `sudo apt update && sudo apt upgrade`. Without it: download and install the newer file as above. The next start of PDT asks for the password once and updates the program in your home folder. Your data in `~/.pdt` stays.
+
+**Remove.** `sudo apt remove pdt` removes the system files. Then each user removes the copy in the home folder with `~/.local/bin/pdt-uninstall`. Your data stays in `~/.pdt` (results, settings, the local database). To delete it too: `rm -rf ~/.pdt`.
+
+## Fedora
+
+Coming in a next release.
 
 ## The database
 
@@ -110,7 +143,7 @@ The two lines must show the same checksum.
 
 ## Third-party software
 
-PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt) for Linux and [licences/windows/NOTICES.txt](licences/windows/NOTICES.txt) for Windows, with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt` (Linux) and `%LOCALAPPDATA%\Programs\PDT\licences` (Windows).
+PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt) for Linux and [licences/windows/NOTICES.txt](licences/windows/NOTICES.txt) for Windows, with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt` (Arch), `/usr/share/doc/pdt` (Ubuntu) and `%LOCALAPPDATA%\Programs\PDT\licences` (Windows).
 
 Some of these licences (the GNU LGPL and GPL, the MPL) ask that their source code is given with the program. That source code, exactly as its authors publish it, is the file `pdt-<version>-linux-x86_64-third-party-sources.tar` (Linux) and `pdt-<version>-windows-x64-third-party-sources.tar` (Windows) of each release. Its `SOURCES.txt` lists each archive with its address and checksum. These files are not encrypted.
 

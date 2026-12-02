@@ -2,11 +2,11 @@
 
 PDT is a toolkit for the design and simulation of electric motors, drive units and battery packs.
 
-This repository holds the install files of PDT, its terms and its licences. It holds no source code.
+This repository holds the install files of PDT, its terms and its licences, and the Nix files that install PDT on NixOS. It holds no source code of PDT.
 
 **You need the PDT password.** The program files are encrypted. PDT asks for the password once, at its first start and after an update. The publisher sends the password to you separately. Without it, the files cannot be used.
 
-**The packages are not signed yet.** Signing comes in a later release. Check a file with its checksum (see "Check a file").
+**The packages are not signed yet.** Signing comes in a later release. Check a file with its checksum (see "Check a file"). On NixOS, Nix does this check itself: it builds PDT only from the file whose sha256 is in this repository.
 
 ## Arch Linux (and systems built on it, such as Omarchy, EndeavourOS, Manjaro)
 
@@ -130,6 +130,42 @@ The Fedora Atomic desktops (Silverblue, Kinoite and the like) are not supported:
 
 **Remove.** `sudo dnf remove pdt` removes the system files. Then each user removes the copy in the home folder with `~/.local/bin/pdt-uninstall`. Your data stays in `~/.pdt` (results, settings, the local database). To delete it too: `rm -rf ~/.pdt`.
 
+## NixOS 26.05 and 26.11
+
+PDT is not in nixpkgs. This repository gives an overlay that adds the package `pdt` to `pkgs`. The package is the Arch package file of the release, which Nix downloads from its release address and checks against the sha256 in [nix/source.json](nix/source.json). A changed or damaged file stops the build. PDT's licence is not a free one, so the configuration allows it for `pdt` only. `x86_64-linux` only.
+
+**Install, configuration that is a flake.** In `flake.nix`, add the input:
+
+```nix
+inputs.pdt.url = "github:KMoula30/pdt-releases";
+```
+
+Give `inputs` to your modules (for example `specialArgs = { inherit inputs; };` in `nixpkgs.lib.nixosSystem`). Then in the configuration:
+
+```nix
+nixpkgs.overlays = [ inputs.pdt.overlays.default ];
+nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ "pdt" ];
+environment.systemPackages = [ pkgs.pdt ];
+```
+
+Then `sudo nixos-rebuild switch --flake .` in the folder of your configuration. The input has no inputs of its own: the package is built with the nixpkgs of your system.
+
+**Install, configuration without flakes.** In `/etc/nixos/configuration.nix` (its first line must name `lib` and `pkgs`, for example `{ config, lib, pkgs, ... }:`):
+
+```nix
+nixpkgs.overlays = [ (import "${builtins.fetchTarball "https://github.com/KMoula30/pdt-releases/archive/main.tar.gz"}/nix/overlay.nix") ];
+nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ "pdt" ];
+environment.systemPackages = [ pkgs.pdt ];
+```
+
+Then `sudo nixos-rebuild switch`. If your configuration already has an `allowUnfreePredicate`, add `"pdt"` to its list. Without the line, the rebuild stops with `Package 'pdt-2.0.0' ... has an unfree license ('unfree'), refusing to evaluate.`
+
+**Start.** Choose "PDT" in the application menu, or run `pdt` in a terminal. The first start asks for the password (click the eye button to see what you type) and installs the program in your home folder (`~/.local/share/pdt`, about 1.9 GB). This takes about a minute. Then your default browser opens PDT. PDT stops by itself 10 minutes after you close its last browser tab, unless a job runs. File, Quit PDT stops it at once. PDT runs in a small sandbox (an FHS environment) that shows the folder layout its programs expect; your home folder, the display and the network are the normal ones.
+
+**Update.** Flake: `nix flake update pdt`, then `sudo nixos-rebuild switch --flake .`. Without flakes: `sudo nixos-rebuild switch --option tarball-ttl 0` (Nix reads the repository again; without the option it uses a copy up to one hour old). The next start of PDT asks for the password once and updates the program in your home folder. Your data in `~/.pdt` stays. To go back, boot or switch to the previous generation.
+
+**Remove.** First, each user removes the copy in the home folder with `pdt-uninstall` (the package gives this command). Then remove the lines and rebuild: this removes the system part. Your data stays in `~/.pdt` (results, settings, the local database). To delete it too: `rm -rf ~/.pdt`. If the package is gone already, `pdt-uninstall` cannot run (the programs of PDT need the sandbox of the package); remove the copy by hand: `rm -rf ~/.local/share/pdt ~/.local/bin/pdt-uninstall`.
+
 ## The database
 
 PDT keeps the metrics of every result in a PostgreSQL database. On the first start you choose one of two ways:
@@ -172,7 +208,7 @@ The two lines must show the same checksum.
 
 ## Third-party software
 
-PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt) for Linux and [licences/windows/NOTICES.txt](licences/windows/NOTICES.txt) for Windows, with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt` (Arch, Fedora), `/usr/share/doc/pdt` (Ubuntu) and `%LOCALAPPDATA%\Programs\PDT\licences` (Windows).
+PDT contains third-party software. Each part keeps its own licence. The list is in [licences/linux/NOTICES.txt](licences/linux/NOTICES.txt) for Linux and [licences/windows/NOTICES.txt](licences/windows/NOTICES.txt) for Windows, with each licence text in the folder of the same name. After the install, the same files are in `/usr/share/licenses/pdt` (Arch, Fedora), `/usr/share/doc/pdt` (Ubuntu), `share/licenses/pdt` of the package in the Nix store (NixOS: `$(dirname $(readlink -f $(command -v pdt)))/../share/licenses/pdt`) and `%LOCALAPPDATA%\Programs\PDT\licences` (Windows).
 
 Some of these licences (the GNU LGPL and GPL, the MPL) ask that their source code is given with the program. That source code, exactly as its authors publish it, is the file `pdt-<version>-linux-x86_64-third-party-sources.tar` (Linux) and `pdt-<version>-windows-x64-third-party-sources.tar` (Windows) of each release. Its `SOURCES.txt` lists each archive with its address and checksum. These files are not encrypted.
 

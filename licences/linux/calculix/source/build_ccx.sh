@@ -35,19 +35,20 @@ RUNTIME_LIBS="libgfortran.so.5 libquadmath.so.0 libgomp.so.1"
 
 rm -rf "$work"/* "$out"/*
 cd "$work"
+# --no-same-owner: the box may run as root; the sources then still belong to the developer.
 
 # SPOOLES 2.2, with the hash overflow fix of the Windows build (I2Ohash/src/util.c) and the
 # fix README.INSTALL names (Tree/src/makeGlobalLib lists drawTree.c, the file is draw.c).
 mkdir SPOOLES.2.2
-(cd SPOOLES.2.2 && tar xzf "$downloads/spooles.2.2.tgz")
+(cd SPOOLES.2.2 && tar --no-same-owner -xzf "$downloads/spooles.2.2.tgz")
 cp "$patches/SPOOLES.2.2/I2Ohash/src/util.c" SPOOLES.2.2/I2Ohash/src/util.c
 sed -i 's/drawTree\.c/draw.c/' SPOOLES.2.2/Tree/src/makeGlobalLib
 make -C SPOOLES.2.2 lib CC=gcc "CFLAGS=$SPOOLES_CFLAGS" RANLIB=ranlib
 
 # ARPACK 96 and its patch, with the Windows build's UTIL/second.f (ETIME as gfortran has it).
 # The library is made folder by folder: ARPACK's own "make lib" loop ignores a failed folder.
-tar xzf "$downloads/arpack96.tar.gz"
-tar xzf "$downloads/arpack96_patch.tar.gz"
+tar --no-same-owner -xzf "$downloads/arpack96.tar.gz"
+tar --no-same-owner -xzf "$downloads/arpack96_patch.tar.gz"
 cp "$patches/ARPACK/UTIL/second.f" ARPACK/UTIL/second.f
 for dir in BLAS LAPACK UTIL SRC; do
     make -C "ARPACK/$dir" home="$work/ARPACK" PLAT=INTEL FC=gfortran "FFLAGS=$ARPACK_FFLAGS" \
@@ -56,7 +57,7 @@ done
 ranlib ARPACK/libarpack_INTEL.a
 
 # CalculiX ccx 2.23, its Linux Makefile.
-tar xjf "$downloads/ccx_2.23.src.tar.bz2"
+tar --no-same-owner -xjf "$downloads/ccx_2.23.src.tar.bz2"
 make -C CalculiX/ccx_2.23/src -j "$jobs" CC=gcc "CFLAGS=$CCX_CFLAGS" "FFLAGS=$CCX_FFLAGS" ccx_2.23
 
 cp CalculiX/ccx_2.23/src/ccx_2.23 "$out/ccx"

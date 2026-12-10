@@ -2,7 +2,7 @@
  {
   "kind": "runtime",
   "name": "cpython",
-  "version": "3.12.13",
+  "version": "3.12.16",
   "licence": "PSF-2.0; the libraries built into it: bzip2, expat, libedit, libffi, liblzma, libuuid, mpdecimal, ncurses, openssl-3, sqlite, zlib (permissive; their texts in this folder)",
   "why": "the Python of the app",
   "verdict": "ok",
@@ -29,7 +29,51 @@
   "why": "required by alive-progress",
   "verdict": "ok",
   "files": [
-   "LICENSE",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "aiohappyeyeballs",
+  "version": "2.7.1",
+  "licence": "Python Software Foundation License; PSF-2.0",
+  "why": "required by aiohttp",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "aiohttp",
+  "version": "3.14.5",
+  "licence": "Apache-2.0 AND MIT",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "aiohttp-cors",
+  "version": "0.8.1",
+  "licence": "Apache Software License; Apache License, Version 2.0",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "aiosignal",
+  "version": "1.4.0",
+  "licence": "Apache Software License; Apache 2.0",
+  "why": "required by aiohttp",
+  "verdict": "ok",
+  "files": [
    "LICENSE"
   ]
  },
@@ -41,14 +85,13 @@
   "why": "required by pymoo",
   "verdict": "ok",
   "files": [
-   "LICENSE",
    "LICENSE"
   ]
  },
  {
   "kind": "python",
   "name": "annotated-doc",
-  "version": "0.0.5",
+  "version": "0.0.7",
   "licence": "MIT",
   "why": "required by fastapi",
   "verdict": "ok",
@@ -59,8 +102,8 @@
  {
   "kind": "python",
   "name": "annotated-types",
-  "version": "0.7.0",
-  "licence": "MIT License",
+  "version": "0.8.0",
+  "licence": "MIT; MIT License",
   "why": "required by pydantic",
   "verdict": "ok",
   "files": [
@@ -70,7 +113,7 @@
  {
   "kind": "python",
   "name": "anyio",
-  "version": "4.15.1",
+  "version": "4.16.0",
   "licence": "MIT",
   "why": "required by starlette",
   "verdict": "ok",
@@ -91,24 +134,25 @@
  },
  {
   "kind": "python",
-  "name": "autograd",
-  "version": "1.8.0",
-  "licence": "MIT License; The MIT License (MIT)",
-  "why": "required by pymoo",
+  "name": "attrs",
+  "version": "26.1.0",
+  "licence": "MIT",
+  "why": "required by jsonschema",
   "verdict": "ok",
   "files": [
-   "license.txt"
+   "LICENSE"
   ]
  },
  {
   "kind": "python",
-  "name": "backoff",
-  "version": "2.2.1",
-  "licence": "MIT License; MIT",
-  "why": "required by posthog",
+  "name": "autograd",
+  "version": "1.9.1",
+  "licence": "MIT",
+  "why": "required by pymoo",
   "verdict": "ok",
   "files": [
-   "LICENSE"
+   "license.txt",
+   "license.txt"
   ]
  },
  {
@@ -125,7 +169,7 @@
  {
   "kind": "python",
   "name": "black",
-  "version": "26.5.1",
+  "version": "26.10.1",
   "licence": "MIT",
   "why": "imported as black",
   "verdict": "ok",
@@ -149,7 +193,7 @@
  {
   "kind": "python",
   "name": "botocore",
-  "version": "1.43.36",
+  "version": "1.43.127",
   "licence": "Apache-2.0",
   "why": "imported as botocore",
   "verdict": "ok",
@@ -241,7 +285,7 @@
  {
   "kind": "python",
   "name": "certifi",
-  "version": "2026.6.17",
+  "version": "2026.10.23",
   "licence": "Mozilla Public License 2.0 (MPL 2.0); MPL-2.0",
   "why": "required by requests",
   "verdict": "ok",
@@ -251,28 +295,27 @@
   ],
   "source": [
    {
-    "file": "certifi-2026.6.17.tar.gz",
-    "url": "https://files.pythonhosted.org/packages/c9/c7/424b75da314c1045981bd9777432fad05a9e0c69daa4ed7e308bbaffe405/certifi-2026.6.17.tar.gz",
-    "sha256": "024c88eeec92ca068db80f02b8b07c9cef7b9fe261d1d535abfd5abd6f6af432"
+    "file": "certifi-2026.10.23.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz",
+    "sha256": "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"
    }
   ]
  },
  {
   "kind": "python",
   "name": "cffi",
-  "version": "2.0.0",
-  "licence": "MIT",
+  "version": "2.1.1",
+  "licence": "MIT-0",
   "why": "required by cryptography",
   "verdict": "ok",
   "files": [
-   "AUTHORS",
    "LICENSE"
   ]
  },
  {
   "kind": "python",
   "name": "charset-normalizer",
-  "version": "3.4.7",
+  "version": "3.5.2",
   "licence": "MIT",
   "why": "required by requests",
   "verdict": "ok",
@@ -283,7 +326,7 @@
  {
   "kind": "python",
   "name": "click",
-  "version": "8.4.2",
+  "version": "8.5.1",
   "licence": "BSD-3-Clause",
   "why": "required by black",
   "verdict": "ok",
@@ -294,7 +337,7 @@
  {
   "kind": "python",
   "name": "cma",
-  "version": "4.4.4",
+  "version": "4.6.0",
   "licence": "BSD-3-Clause",
   "why": "required by pymoo",
   "verdict": "ok",
@@ -304,9 +347,20 @@
  },
  {
   "kind": "python",
+  "name": "colorful",
+  "version": "0.5.8",
+  "licence": "MIT License",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "contourpy",
-  "version": "1.3.3",
-  "licence": "BSD License; BSD 3-Clause License",
+  "version": "1.4.0",
+  "licence": "BSD-3-Clause",
   "why": "imported as contourpy",
   "verdict": "ok",
   "files": [
@@ -316,7 +370,7 @@
  {
   "kind": "python",
   "name": "cryptography",
-  "version": "49.0.0",
+  "version": "50.0.2",
   "licence": "Apache-2.0 OR BSD-3-Clause",
   "why": "imported as cryptography",
   "verdict": "ok",
@@ -340,12 +394,23 @@
  {
   "kind": "python",
   "name": "deprecated",
-  "version": "1.3.1",
-  "licence": "MIT License; MIT",
+  "version": "3.0.1",
+  "licence": "MIT",
   "why": "required by pymoo",
   "verdict": "ok",
   "files": [
-   "LICENSE.rst"
+   "LICENSE.md"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "distlib",
+  "version": "0.4.4",
+  "licence": "Python Software Foundation License; PSF-2.0",
+  "why": "required by virtualenv",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt"
   ]
  },
  {
@@ -396,8 +461,19 @@
  },
  {
   "kind": "python",
+  "name": "filelock",
+  "version": "4.2.12",
+  "licence": "MIT",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "fonttools",
-  "version": "4.63.0",
+  "version": "4.68.0",
   "licence": "MIT",
   "why": "required by ezdxf",
   "verdict": "ok",
@@ -408,8 +484,19 @@
  },
  {
   "kind": "python",
+  "name": "frozenlist",
+  "version": "1.8.0",
+  "licence": "Apache-2.0",
+  "why": "required by aiohttp",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "google-api-core",
-  "version": "2.31.0",
+  "version": "2.44.0",
   "licence": "Apache Software License; Apache 2.0",
   "why": "imported as google",
   "verdict": "ok",
@@ -420,7 +507,7 @@
  {
   "kind": "python",
   "name": "google-auth",
-  "version": "2.55.0",
+  "version": "2.62.2",
   "licence": "Apache Software License; Apache 2.0",
   "why": "imported as google",
   "verdict": "ok",
@@ -431,7 +518,7 @@
  {
   "kind": "python",
   "name": "google-cloud-core",
-  "version": "2.6.0",
+  "version": "2.8.0",
   "licence": "Apache Software License; Apache 2.0",
   "why": "imported as google",
   "verdict": "ok",
@@ -453,9 +540,9 @@
  {
   "kind": "python",
   "name": "google-crc32c",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "licence": "Apache-2.0 (read from dist-info/licenses/LICENSE, the Apache License 2.0 text)",
-  "why": "required by google-resumable-media",
+  "why": "required by google-cloud-storage",
   "verdict": "ok",
   "files": [
    "LICENSE"
@@ -464,7 +551,7 @@
  {
   "kind": "python",
   "name": "google-resumable-media",
-  "version": "2.10.0",
+  "version": "2.11.0",
   "licence": "Apache Software License; Apache 2.0",
   "why": "imported as google",
   "verdict": "ok",
@@ -475,8 +562,8 @@
  {
   "kind": "python",
   "name": "googleapis-common-protos",
-  "version": "1.75.0",
-  "licence": "Apache Software License; Apache 2.0",
+  "version": "1.76.0",
+  "licence": "Apache-2.0",
   "why": "imported as google",
   "verdict": "ok",
   "files": [
@@ -497,13 +584,24 @@
  {
   "kind": "python",
   "name": "greenlet",
-  "version": "3.5.2",
+  "version": "3.5.6",
   "licence": "MIT AND PSF-2.0",
   "why": "required by sqlalchemy",
   "verdict": "ok",
   "files": [
    "LICENSE",
    "LICENSE.PSF"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "grpcio",
+  "version": "1.66.2",
+  "licence": "Apache Software License; Apache License 2.0",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
   ]
  },
  {
@@ -533,7 +631,7 @@
  {
   "kind": "python",
   "name": "idna",
-  "version": "3.18",
+  "version": "3.20",
   "licence": "BSD-3-Clause",
   "why": "required by requests",
   "verdict": "ok",
@@ -620,6 +718,28 @@
  },
  {
   "kind": "python",
+  "name": "jsonschema",
+  "version": "4.26.0",
+  "licence": "MIT",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "jsonschema-specifications",
+  "version": "2025.9.1",
+  "licence": "MIT",
+  "why": "required by jsonschema",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "keyring",
   "version": "25.7.0",
   "licence": "MIT",
@@ -632,7 +752,7 @@
  {
   "kind": "python",
   "name": "kiwisolver",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "licence": "BSD License; =========================",
   "why": "required by matplotlib",
   "verdict": "ok",
@@ -668,7 +788,7 @@
  {
   "kind": "python",
   "name": "moocore",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "licence": "LGPL-2.1-or-later",
   "why": "required by pymoo",
   "verdict": "ok",
@@ -677,9 +797,9 @@
   ],
   "source": [
    {
-    "file": "moocore-0.3.1.tar.gz",
-    "url": "https://files.pythonhosted.org/packages/9c/95/0e36dbb8f44690a3540ca3c8c08f9000799d95a5eeec2a49abc7c76a8a0f/moocore-0.3.1.tar.gz",
-    "sha256": "a8f83cfbc0aa81c1c9dd33e473adbc9b638dc3b1a6943753f8146770bb76bae4"
+    "file": "moocore-0.3.2.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/bc/bc/4c24093162ae638e165b58f531401318a846ff05b327fcab4ed7104febc5/moocore-0.3.2.tar.gz",
+    "sha256": "118f546d27f93e814bf84cc8007ea8e0a2ec2b3e761fe4e54f864165c45e392d"
    }
   ]
  },
@@ -707,8 +827,30 @@
  },
  {
   "kind": "python",
+  "name": "msgpack",
+  "version": "1.2.4",
+  "licence": "Apache-2.0",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "multidict",
+  "version": "7.2.1",
+  "licence": "Apache-2.0",
+  "why": "required by aiohttp",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "mypy-extensions",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "licence": "MIT",
   "why": "required by black",
   "verdict": "ok",
@@ -826,6 +968,28 @@
  },
  {
   "kind": "python",
+  "name": "opencensus",
+  "version": "0.11.4",
+  "licence": "Apache Software License; Apache-2.0",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "opencensus-context",
+  "version": "0.1.3",
+  "licence": "Apache Software License; Apache-2.0",
+  "why": "required by opencensus",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "openpyxl",
   "version": "3.1.5",
   "licence": "MIT License; MIT",
@@ -838,7 +1002,7 @@
  {
   "kind": "python",
   "name": "opentelemetry-api",
-  "version": "1.45.1",
+  "version": "1.45.2",
   "licence": "Apache-2.0",
   "why": "required by fastapi",
   "verdict": "ok",
@@ -848,8 +1012,52 @@
  },
  {
   "kind": "python",
+  "name": "opentelemetry-exporter-prometheus",
+  "version": "0.66b2",
+  "licence": "Apache-2.0",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "opentelemetry-proto",
+  "version": "1.45.2",
+  "licence": "Apache-2.0",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "opentelemetry-sdk",
+  "version": "1.45.2",
+  "licence": "Apache-2.0",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "opentelemetry-semantic-conventions",
+  "version": "0.66b2",
+  "licence": "Apache-2.0",
+  "why": "required by opentelemetry-sdk",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "packaging",
-  "version": "26.2",
+  "version": "26.3",
   "licence": "Apache-2.0 OR BSD-2-Clause",
   "why": "required by black",
   "verdict": "ok",
@@ -873,7 +1081,7 @@
  {
   "kind": "python",
   "name": "paramiko",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "licence": "LGPL-2.1",
   "why": "imported as paramiko",
   "verdict": "ok",
@@ -882,9 +1090,9 @@
   ],
   "source": [
    {
-    "file": "paramiko-5.0.0.tar.gz",
-    "url": "https://files.pythonhosted.org/packages/62/93/dcc25d52f49022ae6175d15e6bd751f1acc99b98bc61fc55e5155a7be2e7/paramiko-5.0.0.tar.gz",
-    "sha256": "36763b5b95c2a0dcfdf1abc48e48156ee425b21efe2f0e787c2dd5a95c0e5e79"
+    "file": "paramiko-5.1.0.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/76/cb/b1fde76618d84b1acf54d3d03d2b833ba5878afd12b9899346cc080f209d/paramiko-5.1.0.tar.gz",
+    "sha256": "239b5f9b2a53006cd54f83cf8495ee742083708ead947882c8dd2786de79f39b"
    }
   ]
  },
@@ -909,7 +1117,7 @@
  {
   "kind": "python",
   "name": "pillow",
-  "version": "12.2.0",
+  "version": "13.0.0",
   "licence": "MIT-CMU",
   "why": "required by matplotlib",
   "verdict": "ok",
@@ -920,8 +1128,8 @@
  {
   "kind": "python",
   "name": "platformdirs",
-  "version": "4.10.0",
-  "licence": "MIT; MIT License",
+  "version": "4.14.7",
+  "licence": "MIT",
   "why": "imported as platformdirs",
   "verdict": "ok",
   "files": [
@@ -943,8 +1151,8 @@
  {
   "kind": "python",
   "name": "posthog",
-  "version": "7.20.5",
-  "licence": "MIT License; MIT",
+  "version": "8.0.2",
+  "licence": "MIT",
   "why": "imported as posthog",
   "verdict": "ok",
   "files": [
@@ -953,8 +1161,32 @@
  },
  {
   "kind": "python",
+  "name": "prometheus-client",
+  "version": "0.26.0",
+  "licence": "Apache-2.0 AND BSD-2-Clause",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "NOTICE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "propcache",
+  "version": "0.5.4",
+  "licence": "Apache-2.0",
+  "why": "required by aiohttp",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "NOTICE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "proto-plus",
-  "version": "1.28.0",
+  "version": "1.29.0",
   "licence": "Apache Software License; Apache 2.0",
   "why": "required by google-api-core",
   "verdict": "ok",
@@ -1004,6 +1236,17 @@
  },
  {
   "kind": "python",
+  "name": "py-spy",
+  "version": "0.4.3",
+  "licence": "MIT License",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "pyarrow",
   "version": "26.0.0",
   "licence": "Apache-2.0",
@@ -1017,7 +1260,7 @@
  {
   "kind": "python",
   "name": "pyasn1",
-  "version": "0.6.3",
+  "version": "0.6.5",
   "licence": "BSD-2-Clause",
   "why": "required by pyasn1-modules",
   "verdict": "ok",
@@ -1050,7 +1293,7 @@
  {
   "kind": "python",
   "name": "pycparser",
-  "version": "3.0",
+  "version": "3.12",
   "licence": "BSD-3-Clause",
   "why": "required by cffi",
   "verdict": "ok",
@@ -1106,7 +1349,7 @@
  {
   "kind": "python",
   "name": "pyparsing",
-  "version": "3.3.2",
+  "version": "3.3.3",
   "licence": "MIT",
   "why": "required by ezdxf",
   "verdict": "ok",
@@ -1120,6 +1363,17 @@
   "version": "2.9.0.post0",
   "licence": "BSD License; Apache Software License; Dual License",
   "why": "required by botocore",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "python-discovery",
+  "version": "1.9.6",
+  "licence": "MIT",
+  "why": "required by virtualenv",
   "verdict": "ok",
   "files": [
    "LICENSE"
@@ -1149,14 +1403,63 @@
  },
  {
   "kind": "python",
+  "name": "ray",
+  "version": "2.54.0",
+  "licence": "Apache 2.0",
+  "why": "imported as ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE",
+   "LICENSE.md",
+   "LICENSE",
+   "LICENSE",
+   "NOTICE",
+   "LICENSE",
+   "LICENSE",
+   "NOTICE",
+   "LICENSE",
+   "LICENSE.txt",
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "referencing",
+  "version": "0.37.0",
+  "licence": "MIT",
+  "why": "required by jsonschema",
+  "verdict": "ok",
+  "files": [
+   "COPYING"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "requests",
   "version": "2.34.2",
   "licence": "Apache Software License; Apache-2.0",
-  "why": "required by google-api-core",
+  "why": "imported as requests",
   "verdict": "ok",
   "files": [
    "LICENSE",
    "NOTICE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "rpds-py",
+  "version": "2026.9.1",
+  "licence": "MIT",
+  "why": "required by jsonschema",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
   ]
  },
  {
@@ -1236,6 +1539,17 @@
  },
  {
   "kind": "python",
+  "name": "smart-open",
+  "version": "9.0.5",
+  "licence": "MIT",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "sqlalchemy",
   "version": "2.0.48",
   "licence": "MIT",
@@ -1248,7 +1562,7 @@
  {
   "kind": "python",
   "name": "starlette",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "licence": "BSD-3-Clause",
   "why": "imported as starlette",
   "verdict": "ok",
@@ -1272,8 +1586,8 @@
  {
   "kind": "python",
   "name": "threadpoolctl",
-  "version": "3.6.0",
-  "licence": "BSD License; BSD-3-Clause",
+  "version": "3.8.0",
+  "licence": "BSD-3-Clause",
   "why": "imported as threadpoolctl",
   "verdict": "ok",
   "files": [
@@ -1313,7 +1627,7 @@
  {
   "kind": "python",
   "name": "typing-inspection",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "licence": "MIT",
   "why": "required by fastapi",
   "verdict": "ok",
@@ -1324,7 +1638,7 @@
  {
   "kind": "python",
   "name": "urllib3",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "licence": "MIT",
   "why": "required by botocore",
   "verdict": "ok",
@@ -1345,6 +1659,17 @@
  },
  {
   "kind": "python",
+  "name": "virtualenv",
+  "version": "21.15.9",
+  "licence": "MIT",
+  "why": "required by ray",
+  "verdict": "ok",
+  "files": [
+   "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
   "name": "websockets",
   "version": "17.3",
   "licence": "BSD-3-Clause",
@@ -1357,7 +1682,7 @@
  {
   "kind": "python",
   "name": "wrapt",
-  "version": "2.2.2",
+  "version": "2.5.2",
   "licence": "BSD-2-Clause",
   "why": "required by deprecated",
   "verdict": "ok",
@@ -1368,12 +1693,24 @@
  {
   "kind": "python",
   "name": "xarray",
-  "version": "2026.4.0",
+  "version": "2026.9.0",
   "licence": "Apache-2.0",
   "why": "imported as xarray",
   "verdict": "ok",
   "files": [
    "LICENSE"
+  ]
+ },
+ {
+  "kind": "python",
+  "name": "yarl",
+  "version": "1.25.1",
+  "licence": "Apache-2.0",
+  "why": "required by aiohttp",
+  "verdict": "ok",
+  "files": [
+   "LICENSE",
+   "NOTICE"
   ]
  },
  {
@@ -2024,7 +2361,7 @@
  {
   "kind": "npm",
   "name": "@babel/runtime",
-  "version": "7.29.10",
+  "version": "7.29.14",
   "licence": "MIT",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -2035,7 +2372,7 @@
  {
   "kind": "npm",
   "name": "@babel/runtime",
-  "version": "8.0.7",
+  "version": "8.1.2",
   "licence": "MIT",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3096,7 +3433,7 @@
  {
   "kind": "npm",
   "name": "d3-array",
-  "version": "3.2.4",
+  "version": "3.2.5",
   "licence": "ISC",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3107,7 +3444,7 @@
  {
   "kind": "npm",
   "name": "d3-color",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "licence": "ISC",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3129,7 +3466,7 @@
  {
   "kind": "npm",
   "name": "d3-format",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "licence": "ISC",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3140,7 +3477,7 @@
  {
   "kind": "npm",
   "name": "d3-interpolate",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "licence": "ISC",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3162,7 +3499,7 @@
  {
   "kind": "npm",
   "name": "d3-time",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "licence": "ISC",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3173,7 +3510,7 @@
  {
   "kind": "npm",
   "name": "d3-time-format",
-  "version": "4.1.0",
+  "version": "4.1.1",
   "licence": "ISC",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3228,7 +3565,7 @@
  {
   "kind": "npm",
   "name": "dompurify",
-  "version": "3.4.17",
+  "version": "3.4.18",
   "licence": "Apache-2.0 (PDT takes this one of the licences it offers)",
   "why": "in the UI bundle",
   "verdict": "ok",
@@ -3281,7 +3618,7 @@
  {
   "kind": "npm",
   "name": "tslib",
-  "version": "2.8.1",
+  "version": "2.9.1",
   "licence": "0BSD",
   "why": "in the UI bundle",
   "verdict": "ok",

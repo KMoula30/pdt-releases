@@ -30,8 +30,8 @@ Server = https://github.com/KMoula30/pdt-releases/releases/download/arch
 **Install without the repository.** Download the package and install the file. Updates then do not come by themselves.
 
 ```
-curl -fLO https://github.com/KMoula30/pdt-releases/releases/download/v2.0.0/pdt-2.0.0-2-x86_64.pkg.tar.zst
-sudo pacman -U ./pdt-2.0.0-2-x86_64.pkg.tar.zst
+curl -fLO https://github.com/KMoula30/pdt-releases/releases/download/v2.1.0/pdt-2.1.0-1-x86_64.pkg.tar.zst
+sudo pacman -U ./pdt-2.1.0-1-x86_64.pkg.tar.zst
 ```
 
 If pacman asks which package gives `org.freedesktop.secrets`, choose `gnome-keyring` (on KDE Plasma: `kwallet`).
@@ -69,8 +69,8 @@ PDT_2.0.0_x64-setup.exe /S
 **Install.** Download the package and install the file. apt installs what PDT needs with it. Updates then do not come by themselves.
 
 ```
-curl -fLO https://github.com/KMoula30/pdt-releases/releases/download/v2.0.0/pdt_2.0.0-1_amd64.deb
-sudo apt install ./pdt_2.0.0-1_amd64.deb
+curl -fLO https://github.com/KMoula30/pdt-releases/releases/download/v2.1.0/pdt_2.1.0-1_amd64.deb
+sudo apt install ./pdt_2.1.0-1_amd64.deb
 ```
 
 **Install with automatic updates.** Add the PDT package repository once, then install:
@@ -102,7 +102,7 @@ sudo apt update
 **Install.** Install the package file from its address. dnf downloads it and installs what PDT needs with it. Updates then do not come by themselves.
 
 ```
-sudo dnf install https://github.com/KMoula30/pdt-releases/releases/download/v2.0.0/pdt-2.0.0-1.x86_64.rpm
+sudo dnf install https://github.com/KMoula30/pdt-releases/releases/download/v2.1.0/pdt-2.1.0-1.x86_64.rpm
 ```
 
 **Install with automatic updates.** Add the PDT package repository once, then install:
@@ -158,7 +158,7 @@ nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ "pd
 environment.systemPackages = [ pkgs.pdt ];
 ```
 
-Then `sudo nixos-rebuild switch`. If your configuration already has an `allowUnfreePredicate`, add `"pdt"` to its list. Without the line, the rebuild stops with `Package 'pdt-2.0.0' ... has an unfree license ('unfree'), refusing to evaluate.`
+Then `sudo nixos-rebuild switch`. If your configuration already has an `allowUnfreePredicate`, add `"pdt"` to its list. Without the line, the rebuild stops with `Package 'pdt-2.1.0' ... has an unfree license ('unfree'), refusing to evaluate.`
 
 **Start.** Choose "PDT" in the application menu, or run `pdt` in a terminal. The first start asks for the password (click the eye button to see what you type) and installs the program in your home folder (`~/.local/share/pdt`, about 1.9 GB). This takes about a minute. Then your default browser opens PDT. PDT stops by itself 10 minutes after you close its last browser tab, unless a job runs. File, Quit PDT stops it at once. PDT runs in a small sandbox (an FHS environment) that shows the folder layout its programs expect; your home folder, the display and the network are the normal ones.
 
@@ -216,7 +216,7 @@ You may replace any third-party library with a version you changed or built your
 
 ## Terms of use
 
-PDT is owned by Konstantinos Moulakis, CEO of MagMotor Engineering L.P. The full terms are in [TERMS.txt](TERMS.txt). In short:
+PDT is owned by Konstantinos Moulakis, CEO of MagMotor Engineering L.P. The Gearbox stage of PDT is licensed to Konstantinos Moulakis by Efstratios Tsolakis, CEO of Versatom Technologies P.C. The full terms are in [TERMS.txt](TERMS.txt). In short:
 
 - You may install and use PDT for evaluation and for the internal work of your organisation.
 - You may not give PDT, or a copy of it, to anyone outside your organisation without the owner's written permission.

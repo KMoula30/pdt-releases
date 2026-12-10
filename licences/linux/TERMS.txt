@@ -4,6 +4,9 @@ PDT, the Powertrain Design Toolkit, is owned by Konstantinos Moulakis, CEO of Ma
 Engineering L.P. ("the owner"). Copyright (c) 2026 the owner. All rights are reserved,
 except the rights these terms and the third-party licences give.
 
+The Gearbox stage of PDT is licensed to Konstantinos Moulakis by Efstratios Tsolakis, CEO
+of Versatom Technologies P.C.
+
 1. Use. You may install and use PDT for evaluation and for the internal work of your
    organisation.
 
